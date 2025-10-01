@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Notes</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header-wrapper">
+          <a class="header-logo" href="/">
+            <img src="./images/logo.png" alt="logo"
+          /></a>
+          <div class="number-of-notes">
+            <img src="./images/notes.png" alt="notes" class="notes-image" />
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="content">
+      <div class="container">
+        <div class="main-wrapper">
+          <form action="" class="note-form">
+            <div class="form-wrapper">
+              <div class="add-new-note">
+                <label>Название заметки</label>
+                <input
+                  type="text"
+                  placeholder="Напишите название новой заметки..."
+                  class="input"
+                />
+              </div>
+              <div class="description-wrapper">
+                <div class="description-of-new-note">
+                  <label>Описание новой заметки</label>
+                  <textarea
+                    placeholder="Напишите описание новой заметки..."
+                    class="textarea"
+                    maxlength="200"
+                  ></textarea>
+                </div>
+                <fieldset class="colors">
+                  <legend class="title-color">Выберите цвет заметки</legend>
+                  <ul class="radio-list">
+                    <li>
+                      <input
+                        checked
+                        class="radio"
+                        type="radio"
+                        name="color"
+                        value="yellow"
+                        aria-label="yellow"
+                      />
+                    </li>
+                    <li>
+                      <input
+                        class="radio"
+                        type="radio"
+                        name="color"
+                        value="green"
+                        aria-label="green"
+                      />
+                    </li>
+                    <li>
+                      <input
+                        class="radio"
+                        type="radio"
+                        name="color"
+                        value="blue"
+                        aria-label="blue"
+                      />
+                    </li>
+                    <li>
+                      <input
+                        class="radio"
+                        type="radio"
+                        name="color"
+                        value="red"
+                        aria-label="red"
+                      />
+                    </li>
+                    <li>
+                      <input
+                        class="radio"
+                        type="radio"
+                        name="color"
+                        value="purple"
+                        aria-label="purple"
+                      />
+                    </li>
+                  </ul>
+                  <button type="submit" class="button-add-new-note">
+                    <img
+                      src="./images/button.png"
+                      alt="plus"
+                      class="button-icon"
+                    />
+                    Добавить заметку
+                  </button>
+                </fieldset>
+              </div>
+            </div>
+          </form>
+
+          <div class="filter-box"></div>
+
+          <ul class="notes-list"></ul>
+
+          <div class="messages-box-wrapper">
+            <div class="messages-box"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

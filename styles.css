@@ -1,0 +1,432 @@
+/* Reset and base styles  */
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+/* Links */
+a, a:link, a:visited  {
+    text-decoration: none;
+}
+
+a:hover  {
+    text-decoration: none;
+}
+
+/* Common */
+aside, nav, footer, header, section, main {
+	display: block;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    font-size: inherit;
+	font-weight: inherit;
+}
+
+ul, ul li {
+	list-style: none;
+}
+
+img {
+	vertical-align: top;
+    max-width: 100%;
+	height: auto;
+}
+
+/* Form */
+input, textarea, button, select {
+	font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+
+button, input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background-color: transparent;
+    background: none;
+    cursor: pointer;
+}
+
+/*------------Fonts------------------*/
+@font-face {
+    font-family: 'Montserrat';
+    src: url(./fonts/Montserrat-Bold.woff2) format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(./fonts/Montserrat-Medium.woff2) format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(./fonts/Montserrat-Regular.woff2) format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #fff;
+    min-width: 375px;
+} 
+
+.container {
+    height: 100%;
+    width: 100%;
+    max-width: 1180px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+    /* border: 1px solid red; */
+}
+
+/*--------------------------------------Styles for header--------------------------------------*/
+header {
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px 0 #0b0c0d29, 0 0 1px 0 #0b0c0d3d;
+}
+
+.header-wrapper {
+    padding: 18px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.number-of-notes {  
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.title-number-of-notes {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: right;
+    color: #000;
+}
+
+.num {
+    font-weight: 700;
+}
+
+/*-----------------------------Styles for form------------------------------*/
+.note-form {
+    margin-bottom: 24px;
+    padding: 24px;
+    box-shadow: 0 8px 12px 0 #0b0c0d14, 0 16px 24px 0 #0b0c0d0a, 0 1px 2px 0 #0b0c0d14;
+}
+
+.form-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 2;
+    color: #919191;
+}
+
+input::placeholder, textarea::placeholder {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #919191;
+}
+
+.add-new-note {
+    max-width: 344px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 6px 12px;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+}
+
+/*-------------------Styles for description note-------------------*/
+.description-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.description-of-new-note {
+    width: 100%;
+    max-width: 848px;
+    display: flex;
+    flex-direction: column
+}
+
+textarea {
+    height: 100%;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 6px 12px;
+    resize: none;
+}
+
+/*----------------Styles for new colors-----------------*/
+.colors {
+    all: unset
+}
+
+.title-color {
+    all: unset;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 2;
+    color: #919191;
+}
+
+.radio-list {
+    display: flex;
+    gap: 14px;
+    list-style: none;
+    padding-left: 0;
+}
+
+.radio {
+    appearance: none;
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: green;
+    cursor: pointer;
+}
+
+.radio[value="red"] {
+    background-color: #F37D7D;
+}
+
+.radio[value="green"] {
+    background-color: #C2F37D;
+}
+
+.radio[value="blue"] {
+    background-color: #7DE1F3;
+}
+
+.radio[value="yellow"] {
+    background-color: #F3DB7D;
+}
+
+.radio[value="purple"] {
+    background-color: #E77DF3;
+}
+
+.radio:checked {
+    border-color: white;
+    box-shadow: 0 0 0 3px white,  
+    0 0 0 4.5px #007BFF;
+}
+
+.button-add-new-note {
+    min-width: 232px;
+    margin-top: 12px;
+    border-radius: 10px;
+    padding: 6px 24px;
+    background-color: #457cdc;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #fff;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+/*-----------------------------Styles for filter-box------------------------------*/
+.filter-box {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 12px;
+}
+
+.checkbox {
+    cursor: pointer;
+}
+
+.favorites-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #000;
+    cursor: pointer;
+}
+
+/*-----------------------------Styles for notes------------------------------*/
+.notes-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.title-no-notes {
+    margin: auto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: #000;
+}
+
+.note { /* <----- Фон новой заметки*/
+    flex: 1 1 367px;
+    list-style: none;
+    min-width: 250px;
+    max-width: 367px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(11, 12, 13, 0.08), 0 8px 16px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    background-color: #f3db7d;
+    overflow: hidden
+}
+
+.note.yellow {
+    background-color: #F3DB7D;
+}
+.note.green {
+    background-color: #C2F37D;
+}
+.note.blue {
+    background-color: #7DE1F3;
+}
+.note.red {
+    background-color: #F37D7D;
+}
+.note.purple {
+    background-color: #E77DF3;
+}
+
+.note-title-wrapper {
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.note-title {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #292515;
+    flex: 1;
+    min-width: 0;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.note-description {
+    height: 100%;
+    padding: 12px;
+    background: #fff;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.buttons {
+    display: flex;
+    flex-shrink: 1;
+    gap: 12px;
+}
+
+.heart {
+    border: none;
+    outline: none;
+    background: none;
+    padding: 0;
+}
+
+.trash {
+    border: none;
+    outline: none;
+    background: none;
+    padding: 0;
+    }
+
+/*-----------------------------Styles for messages------------------------------*/
+.messages-box-wrapper {
+    position: sticky;
+    bottom: 20px; 
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.messages-box {
+    position: sticky;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+
+    margin-bottom: 72px;
+}
+
+.isDoneMessage {
+    border-radius: 10px;
+    padding: 12px 24px;
+    width: 230px;
+    height: 48px;
+    box-shadow: 0 8px 12px 0 rgba(11, 12, 13, 0.08), 0 16px 24px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    background: #47b27d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.titleMessage {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.71429;
+    color: #fff;
+}
+
+.errorMessage, .isDeleteMessage {
+    border-radius: 10px;
+    padding: 12px 24px;
+    box-shadow: 0 8px 12px 0 rgba(11, 12, 13, 0.08), 0 16px 24px 0 rgba(11, 12, 13, 0.04), 0 1px 2px 0 rgba(11, 12, 13, 0.08);
+    background: #f23d5b;
+    display: flex;
+    gap: 10px;
+}
+
+/*-----------Адаптив---------------*/
+@media screen and (max-width: 992px){
+    .form-wrapper {
+        flex-wrap: wrap;
+    }
+    .description-wrapper {
+        flex-direction: column;
+    }
+
+    .note {
+        flex-basis: 300px;
+    }
+}
